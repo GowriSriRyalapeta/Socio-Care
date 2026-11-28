@@ -51,7 +51,7 @@ setup-app.*  Scripts that generate run-app from the app/ files
 You need Node.js 20 or newer, Git, and a PostgreSQL database (for example a free Neon project).
 
 ```bash
-git clone https://github.com/harshitdwivedi07/socio-care.git
+git clone https://github.com/GowriSriRyalapeta/Socio-Care.git
 cd socio-care
 ```
 
